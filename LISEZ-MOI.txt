@@ -1,0 +1,36 @@
+RENCONTRES BSL — PROJET COMPLET (PROTOTYPE FRONT-END)
+=====================================================
+
+Contenu du ZIP
+--------------
+- index.html : application web autonome côté interface, prête à ouvrir dans un navigateur.
+- LISEZ-MOI.txt : instructions et limites de la démonstration.
+
+Fonctionnalités incluses
+------------------------
+- Intro de 6 secondes avec drapeau BSL animé dans le vent.
+- Écrans d’accueil et d’inscription, profil et modification du profil.
+- Chat privé 1 contre 1 et chat public de démonstration.
+- Ajout de photos et vidéos locales aux conversations (limite 12 Mo par fichier).
+- Carte Leaflet centrée sur le Bas-Saint-Laurent, repères de membres et mode fantôme.
+- Réglage de position approximative/précise (coordonnée de démonstration; aucun GPS n’est demandé).
+- Navigation réparée entre accueil, carte, public, messages, profil et sous-écrans.
+- Statut en ligne/absent/occupé, filtres, signalement et pages légales.
+- Emplacements publicitaires de démonstration : bannières et interstitiel chronométré pendant l’exploration.
+- Sauvegarde locale du profil et des textes dans le navigateur avec localStorage.
+
+Ouverture
+---------
+1. Décompressez le ZIP.
+2. Ouvrez index.html avec Chrome, Firefox, Edge ou Safari.
+3. Une connexion Internet est nécessaire pour charger Leaflet, les tuiles OpenStreetMap et les polices web. Le reste de l’interface est dans index.html.
+
+Important — prototype, pas un service en production
+--------------------------------------------------
+Les noms et profils affichés sont des données fictives de démonstration. Les messages restent sur l’appareil; ils ne sont pas transmis à d’autres personnes. Les appels audio/vidéo sont des maquettes d’interface et ne transmettent aucun son ni vidéo. Les publicités sont des emplacements de test, non connectés à une régie et ne génèrent aucun revenu. Les options de localisation utilisent des coordonnées d’exemple; elles ne récupèrent pas le GPS.
+
+Pour une vraie application multi-utilisateur, il faudra ajouter un serveur avec authentification, base de données, stockage sécurisé des médias, règles de confidentialité, modération et service d’appels WebRTC. Il faudra également remplacer les annonces de démonstration par un fournisseur publicitaire approuvé et ses identifiants. Ne mettez jamais de clés privées dans index.html.
+
+Vérification effectuée
+----------------------
+Le HTML contient 16 écrans, ses balises de conteneur sont équilibrées et la syntaxe JavaScript a été contrôlée. Les services externes (carte, polices) dépendent d’Internet.
